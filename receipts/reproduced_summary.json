@@ -1,0 +1,183 @@
+{
+  "primary_343": {
+    "batch": {
+      "tp": 83,
+      "fp": 98,
+      "fn": 49
+    },
+    "single_fallback": {
+      "tp": 85,
+      "fp": 85,
+      "fn": 47
+    },
+    "calls": 2034,
+    "cost": 0.135411
+  },
+  "primary_top3": {
+    "minicheck": {
+      "tp": 58,
+      "fp": 55,
+      "fn": 74
+    },
+    "length": {
+      "tp": 50,
+      "fp": 54,
+      "fn": 82
+    },
+    "calls": 477,
+    "cost": 0.031216
+  },
+  "primary_three_way": {
+    "tp": 74,
+    "fp": 119,
+    "fn": 58,
+    "calls": 42,
+    "cost": 0.002815
+  },
+  "reserve_80": {
+    "batch": {
+      "tp": 17,
+      "fp": 42,
+      "fn": 17
+    },
+    "single": {
+      "tp": 18,
+      "fp": 40,
+      "fn": 16
+    },
+    "top3_minicheck": {
+      "tp": 15,
+      "fp": 19,
+      "fn": 19
+    },
+    "top3_length": {
+      "tp": 7,
+      "fp": 15,
+      "fn": 27
+    },
+    "three_way": {
+      "tp": 20,
+      "fp": 49,
+      "fn": 14
+    },
+    "full_calls": 554,
+    "mb_calls": 152,
+    "cost": 0.049381
+  },
+  "p2_plus": {
+    "hy4-flash": {
+      "batch": {
+        "tp": 26,
+        "fp": 71,
+        "fn": 8
+      },
+      "single": {
+        "tp": 28,
+        "fp": 97,
+        "fn": 6
+      },
+      "top3_minicheck": {
+        "tp": 23,
+        "fp": 43,
+        "fn": 11
+      },
+      "top3_length": {
+        "tp": 13,
+        "fp": 28,
+        "fn": 21
+      },
+      "three_way": {
+        "tp": 21,
+        "fp": 58,
+        "fn": 13
+      },
+      "rows": 706,
+      "cost": 0.057487
+    },
+    "deepseek-v4.1-flash-1214": {
+      "batch": {
+        "tp": 16,
+        "fp": 42,
+        "fn": 18
+      },
+      "single": {
+        "tp": 20,
+        "fp": 53,
+        "fn": 14
+      },
+      "top3_minicheck": {
+        "tp": 15,
+        "fp": 35,
+        "fn": 19
+      },
+      "top3_length": {
+        "tp": 11,
+        "fp": 26,
+        "fn": 23
+      },
+      "three_way": {
+        "tp": 19,
+        "fp": 49,
+        "fn": 15
+      },
+      "rows": 706,
+      "cost": 0.03772
+    }
+  },
+  "exp2": {
+    "calls": 1206,
+    "pairs": 603,
+    "identical": 445,
+    "flipped": 158,
+    "cost": 0.205804
+  },
+  "g0": {
+    "calls": 37,
+    "cost": 0.002973,
+    "providers": [
+      "CoreWeave"
+    ]
+  },
+  "p0a": {
+    "calls": 93,
+    "ok": 93,
+    "prompt_n_by_ub": {
+      "128": [
+        626,
+        762,
+        1201,
+        1357
+      ],
+      "256": [
+        626,
+        762,
+        1201,
+        1357
+      ],
+      "512": [
+        626,
+        762,
+        1201,
+        1357
+      ]
+    }
+  },
+  "p0b": {
+    "on": {
+      "calls": 104,
+      "ok": 104,
+      "queries": 113919.0,
+      "hits": 97056.0,
+      "hit_rate": 0.851974
+    },
+    "off": {
+      "calls": 104,
+      "ok": 104,
+      "queries": 0,
+      "hits": 0,
+      "hit_rate": 0.0
+    },
+    "compared_sentences": 176,
+    "verdict_flips": 0
+  }
+}

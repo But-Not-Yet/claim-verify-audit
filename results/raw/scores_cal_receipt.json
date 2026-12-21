@@ -1,0 +1,42 @@
+{
+  "device_map_bypass": "1",
+  "host": "<user>-System-Product-Name",
+  "platform": "Linux-7.0.0-44-generic-x86_64-with-glibc2.39",
+  "packages": {
+    "torch": "2.13.0+rocm10.0.0",
+    "transformers": "4.46.3",
+    "accelerate": "1.12.0",
+    "nltk": "3.10.4",
+    "tokenizers": "0.20.3",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "huggingface-hub": "0.36.2"
+  },
+  "device": "cuda:0",
+  "dtype": "torch.float32",
+  "params": 783150080,
+  "author": {
+    "inference.py": "325292ec98f0e0902ada035d0e0d0395017082bd1b12a7a8e63e2d15df012d5a",
+    "minicheck.py": "bf1f7e7dc0d4eec7633c61d9c23eee720feea8422fe757394acc678155eed9b6",
+    "utils.py": "d18d28c6ddc0a38d4186841304f3f164b72942a91fe3e13664b0965cba2c2d65"
+  },
+  "weight_sha": "41291881e13c6235ed47149cec903bee9493e45d9d7325587a9fa2e266c526c0",
+  "code": "1720aa076149775779d5f965d7d4cbceae438bc087a0740ef44d1c5d7c152ae0",
+  "source": "/tmp/blind_cal.jsonl",
+  "source_sha": "aac4938867676d44acda09d0f2623facbaee908a349cca38ea0345347179a614",
+  "output": "/tmp/scores_cal.jsonl",
+  "output_sha": "2e3321aced4e1e60ed77b78672d39c0e7b16eba4d25c609b2e9188c84418584f",
+  "replies": 80,
+  "units": 474,
+  "nltk_data": "<home>/nltk_data",
+  "seconds": 42.66875878699648,
+  "model_load_seconds": 2.34227684000507,
+  "meters": {
+    "forward_calls": 474,
+    "real_input_tokens": 469525,
+    "padded_input_tokens": 564180,
+    "decoder_input_tokens": 835,
+    "chunk_claim_pairs": 835
+  },
+  "start_utc": "2026-12-20T23:00:11.294033+00:00"
+}
