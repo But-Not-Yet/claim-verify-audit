@@ -1,0 +1,37 @@
+⚠ [18250/18256] Built InannaV9.Core (5.8s)
+warning: InannaV9/Core.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: InannaV9/Core.lean:68:0: 'InannaV9.arc_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InannaV9/Core.lean:69:0: 'InannaV9.kitagawa_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InannaV9/Core.lean:70:0: 'InannaV9.worst_case_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InannaV9/Core.lean:71:0: 'InannaV9.bounds_u51' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InannaV9/Core.lean:72:0: 'InannaV9.loss_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InannaV9/Core.lean:73:0: 'InannaV9.cache_loss_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [18251/18256] Ran InannaV9.Core:irArts
+warning: InannaV9/Core.lean: imports `Mathlib` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+ℹ [18252/18256] Built InannaV9.PaperChecks (2.8s)
+info: InannaV9/PaperChecks.lean:100:0: 'InannaV9.PaperChecks.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InannaV9/PaperChecks.lean:101:0: 'InannaV9.PaperChecks.four_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InannaV9/PaperChecks.lean:102:0: 'InannaV9.PaperChecks.interaction' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InannaV9/PaperChecks.lean:103:0: 'InannaV9.PaperChecks.equal_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InannaV9/PaperChecks.lean:104:0: 'InannaV9.PaperChecks.table_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InannaV9/PaperChecks.lean:105:0: 'InannaV9.PaperChecks.cancel_shared' depends on axioms: [propext, Quot.sound]
+info: InannaV9/PaperChecks.lean:106:0: 'InannaV9.PaperChecks.exact_range_u51' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InannaV9/PaperChecks.lean:107:0: 'InannaV9.PaperChecks.fixed_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: InannaV9/PaperChecks.lean:108:0: 'InannaV9.PaperChecks.decision' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [18254/18256] Built InannaV9 (2.4s)
+Build completed successfully (18256 jobs).
+'InannaV9.arc_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InannaV9.kitagawa_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InannaV9.worst_case_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InannaV9.bounds_u51' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InannaV9.loss_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InannaV9.cache_loss_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InannaV9.PaperChecks.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InannaV9.PaperChecks.four_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InannaV9.PaperChecks.interaction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InannaV9.PaperChecks.equal_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InannaV9.PaperChecks.table_x' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InannaV9.PaperChecks.cancel_shared' depends on axioms: [propext, Quot.sound]
+'InannaV9.PaperChecks.exact_range_u51' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InannaV9.PaperChecks.fixed_pool' depends on axioms: [propext, Classical.choice, Quot.sound]
+'InannaV9.PaperChecks.decision' depends on axioms: [propext, Classical.choice, Quot.sound]

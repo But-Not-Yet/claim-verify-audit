@@ -1,7 +1,8 @@
 {
   "name": "claim-verification-audit v9 reproduction",
-  "files": 41,
-  "bytes": 6809479,
+  "files": 50,
+  "bytes": 6823844,
   "data_included": false,
-  "raw_language_included": false
+  "raw_language_included": false,
+  "formalization_included": true
 }

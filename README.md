@@ -13,6 +13,7 @@ Code and numeric results for the v9 claim-verification measurement audit. No pro
 - `scripts/reproduce_results.py` — deterministic re-analysis from numeric results.
 - `results/` — numeric labels, scores, verdicts, token usage, costs, and request hashes.
 - `receipts/reproduced_summary.json` — machine-readable summary.
+- `formalization/InannaV9/` — Lean 4.36.0/Mathlib proofs (15 theorems; no data or model calls).
 - `MANIFEST.sha256` — hashes for this package.
 - `HASH_PROVENANCE.md` — coverage and status of request hashes.
 
